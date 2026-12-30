@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#fdfaf3">
-<title>حساب في دماغك — ١٢ حيلة حساب سريع</title>
-<meta name="description" content="كتاب صغير بيعلّمك تحسب بسرعة في دماغك: الضرب في ١١، النسب المئوية، المربعات، والتحقق من الحساب.">
+<title>حساب في دماغك — ١٩ حيلة حساب سريع</title>
+<meta name="description" content="كتاب صغير بيعلّمك تحسب بسرعة في دماغك: الضرب في ١١ و١٥ و١٢٥، ضرب الأرقام من ١١ لـ ١٩، المربعات القريبة من ١٠٠، مجموع الأعداد المتتالية، الكسور كنسبة، والباقي من القسمة على ٩.">
 <style>
 :root{
   --paper:#fdfaf3; --ink:#1c1917; --muted:#6b6257; --line:#e7dfd2;
@@ -126,6 +126,14 @@ h3.sec{font-size:16px;color:var(--muted);font-weight:600;margin:26px 0 10px;lett
 #idx a .t{flex:1}
 #idx a .ck{color:#15803d;font-size:15px}
 
+/* part divider */
+.partband{background:var(--teal-soft);color:var(--teal);border-radius:16px;padding:16px;margin:6px 0 20px;text-align:center}
+.partband .pk{display:block;font-size:14px;letter-spacing:2px}
+.partband .pt{display:block;font-size:23px;font-weight:700;margin-top:2px}
+.fracgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 14px}
+.fracgrid div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:16px;direction:ltr;text-align:left;font-variant-numeric:tabular-nums}
+#idx li.idxpart{border-bottom:none;color:var(--teal);font-size:14px;font-weight:700;letter-spacing:2px;padding:20px 4px 4px}
+
 /* quiz */
 #quiz .qz{border:1px solid var(--line);border-radius:16px;padding:16px;background:var(--card);margin:14px 0}
 #quiz .qz .qn{font-size:14px;color:var(--muted)}
@@ -148,7 +156,8 @@ footer{color:var(--muted);font-size:15px;text-align:center;padding:30px 0 10px}
   <section id="cover">
     <div class="kicker">كتاب صغير</div>
     <h1>حساب في دماغك</h1>
-    <p class="sub">١٢ حيلة تحسب بيها بسرعة، من غير آلة حاسبة.</p>
+    <p class="sub">١٩ حيلة تحسب بيها بسرعة، من غير آلة حاسبة.</p>
+    <p class="sub" style="font-size:16px">الجزء الأول ١٢ حيلة، والجزء التاني ٧ حيل جديدة.</p>
     <div class="rule"></div>
     <p class="how">كل فصل فيه فكرة واحدة بس: الفكرة، أمثلة محلولة خطوة بخطوة، وسؤال تحله بنفسك. لو نسيت حاجة، ارجع للفصل في أي وقت.</p>
     <button class="btn primary" id="startBtn" style="font-size:19px;padding:12px 26px">ابدأ القراءة</button>
@@ -475,14 +484,295 @@ footer{color:var(--muted);font-size:15px;text-align:center;padding:30px 0 10px}
     <div class="donewrap"><button class="btn" data-done="12">خلصت الفصل ده ✓</button></div>
   </section>
 
-  <section class="chapter" id="quiz" data-n="13">
+
+  <section class="chapter" id="ch13" data-n="13">
+    <div class="partband"><span class="pk">الجزء التاني</span><span class="pt">٧ حيل كمان</span></div>
+    <header class="chead"><span class="cnum num">13</span><h2>الضرب في 15</h2></header>
+    <p class="lead">بدل ما تضرب في ١٥، زوّد على الرقم نصه، وبعدين حط صفر في الآخر.</p>
+    <div class="idea"><b>الفكرة:</b> <span class="num">24 × 15</span> ← نص الـ<span class="num">24</span> هو <span class="num">12</span>، و<span class="num">24 + 12 = 36</span> ← زوّد صفر ← <span class="num">360</span>.</div>
+
+    <h3 class="sec">أمثلة محلولة</h3>
+    <div class="ex">
+      <div class="eq">24 × 15 = 360</div>
+      <div class="steps"><span class="num">24 + 12 = 36</span> ← <span class="num">360</span></div>
+    </div>
+    <div class="ex">
+      <div class="eq">46 × 15 = 690</div>
+      <div class="steps"><span class="num">46 + 23 = 69</span> ← <span class="num">690</span></div>
+    </div>
+    <div class="ex">
+      <div class="eq">32 × 15 = 480</div>
+      <div class="steps"><span class="num">32 + 16 = 48</span> ← <span class="num">480</span></div>
+    </div>
+    <div class="ex">
+      <div class="eq">17 × 15 = 255</div>
+      <div class="steps">لو الرقم فردي، النص بيطلع بكسر: <span class="num">17 + 8.5 = 25.5</span> ← <span class="num">255</span></div>
+    </div>
+
+    <div class="why"><b>ليه بتشتغل؟</b> لأن <span class="num">15 = 1.5 × 10</span>. الضرب في ١.٥ معناه الرقم + نصه، وبعدين الضرب في ١٠ بيحط الصفر.</div>
+
+    <h3 class="sec">جرّب بنفسك</h3>
+    <div class="drill" data-drill="x15"></div>
+
+    <div class="q">
+      <div class="qt">السؤال</div>
+      <div class="qtext">34 × 15 = ?</div>
+      <div class="qtext">62 × 15 = ?</div>
+      <details class="reveal"><summary>شوف الإجابة</summary><div class="ans"><span class="num">34 × 15 = 510</span> (34+17=51) و <span class="num">62 × 15 = 930</span> (62+31=93)</div></details>
+    </div>
+    <div class="donewrap"><button class="btn" data-done="13">خلصت الفصل ده ✓</button></div>
+  </section>
+
+  <section class="chapter" id="ch14" data-n="14">
+    <header class="chead"><span class="cnum num">14</span><h2>الضرب في 125</h2></header>
+    <p class="lead">١٢٥ هو تُمن الألف. يعني اقسم على ٨، وبعدين حط تلات أصفار.</p>
+    <div class="idea"><b>الفكرة:</b> <span class="num">32 × 125</span> ← <span class="num">32 ÷ 8 = 4</span> ← <span class="num">4000</span>.</div>
+
+    <h3 class="sec">أمثلة محلولة</h3>
+    <div class="ex">
+      <div class="eq">32 × 125 = 4000</div>
+      <div class="steps"><span class="num">32 ÷ 8 = 4</span> ← <span class="num">4000</span></div>
+    </div>
+    <div class="ex">
+      <div class="eq">24 × 125 = 3000</div>
+      <div class="steps"><span class="num">24 ÷ 8 = 3</span> ← <span class="num">3000</span></div>
+    </div>
+    <div class="ex">
+      <div class="eq">56 × 125 = 7000</div>
+      <div class="steps"><span class="num">56 ÷ 8 = 7</span> ← <span class="num">7000</span></div>
+    </div>
+    <div class="ex">
+      <div class="eq">48 × 125 = 6000</div>
+      <div class="steps"><span class="num">48 ÷ 8 = 6</span> ← <span class="num">6000</span></div>
+    </div>
+
+    <div class="why"><b>ليه بتشتغل؟</b> لأن <span class="num">1000 ÷ 8 = 125</span>. فالضرب في ١٢٥ = ضرب في ١٠٠٠ (تلات أصفار) وقسمة على ٨، والقسمة على ٨ مجرد تنصيف تلات مرات: <span class="num">32 → 16 → 8 → 4</span>.</div>
+
+    <h3 class="sec">جرّب بنفسك</h3>
+    <div class="drill" data-drill="x125"></div>
+
+    <div class="q">
+      <div class="qt">السؤال</div>
+      <div class="qtext">72 × 125 = ?</div>
+      <div class="qtext">40 × 125 = ?</div>
+      <details class="reveal"><summary>شوف الإجابة</summary><div class="ans"><span class="num">72 × 125 = 9000</span> (72÷8=9) و <span class="num">40 × 125 = 5000</span> (40÷8=5)</div></details>
+    </div>
+    <div class="donewrap"><button class="btn" data-done="14">خلصت الفصل ده ✓</button></div>
+  </section>
+
+  <section class="chapter" id="ch15" data-n="15">
+    <header class="chead"><span class="cnum num">15</span><h2>الضرب بين 11 و 19</h2></header>
+    <p class="lead">أي رقمين من ١١ لـ ١٩: زوّد آحاد واحد على التاني، اضرب في ١٠، وزوّد حاصل ضرب الآحاد.</p>
+    <div class="idea"><b>الفكرة:</b> <span class="num">13 × 14</span> ← <span class="num">13 + 4 = 17</span> ← <span class="num">170</span> وزوّد <span class="num">3 × 4 = 12</span> ← <span class="num">182</span>.</div>
+
+    <h3 class="sec">أمثلة محلولة</h3>
+    <div class="ex">
+      <div class="eq">13 × 14 = 182</div>
+      <div class="steps"><span class="num">13 + 4 = 17</span> ← <span class="num">170 + 12 = 182</span></div>
+    </div>
+    <div class="ex">
+      <div class="eq">12 × 16 = 192</div>
+      <div class="steps"><span class="num">12 + 6 = 18</span> ← <span class="num">180 + 12 = 192</span></div>
+    </div>
+    <div class="ex">
+      <div class="eq">15 × 18 = 270</div>
+      <div class="steps"><span class="num">15 + 8 = 23</span> ← <span class="num">230 + 40 = 270</span></div>
+    </div>
+    <div class="ex">
+      <div class="eq">19 × 17 = 323</div>
+      <div class="steps"><span class="num">19 + 7 = 26</span> ← <span class="num">260 + 63 = 323</span></div>
+    </div>
+
+    <div class="why"><b>ليه بتشتغل؟</b> أي رقم من ١١ لـ ١٩ هو <span class="num">10 + آحاده</span>. فـ<span class="num">(10+أ) × (10+ب) = 100 + 10×(أ+ب) + أ×ب</span>، والـ١٠٠ مع الـ<span class="num">10×(أ+ب)</span> بيساووا <span class="num">(الرقم الأول + ب) × 10</span>.</div>
+
+    <h3 class="sec">جرّب بنفسك</h3>
+    <div class="drill" data-drill="teens"></div>
+
+    <div class="q">
+      <div class="qt">السؤال</div>
+      <div class="qtext">14 × 17 = ?</div>
+      <div class="qtext">18 × 16 = ?</div>
+      <details class="reveal"><summary>شوف الإجابة</summary><div class="ans"><span class="num">14 × 17 = 238</span> (14+7=21 ← 210+28) و <span class="num">18 × 16 = 288</span> (18+6=24 ← 240+48)</div></details>
+    </div>
+    <div class="donewrap"><button class="btn" data-done="15">خلصت الفصل ده ✓</button></div>
+  </section>
+
+  <section class="chapter" id="ch16" data-n="16">
+    <header class="chead"><span class="cnum num">16</span><h2>مربعات قريبة من 100</h2></header>
+    <p class="lead">٩٧² أو ١٠٣² في ثانية: خد الفرق عن ١٠٠، اطرحه (أو زوّده)، وحط مربع الفرق في آخر خانتين.</p>
+    <div class="idea"><b>الفكرة:</b> <span class="num">97²</span> ← الفرق <span class="num">3</span> ← <span class="num">97 − 3 = 94</span>، و<span class="num">3² = 9</span> ← <span class="num">9409</span>. و<span class="num">103²</span> ← <span class="num">103 + 3 = 106</span>، و<span class="num">09</span> ← <span class="num">10609</span>.</div>
+
+    <h3 class="sec">أمثلة محلولة</h3>
+    <div class="ex">
+      <div class="eq">97² = 9409</div>
+      <div class="steps"><span class="num">97 − 3 = 94</span> ثم <span class="num">09</span></div>
+    </div>
+    <div class="ex">
+      <div class="eq">96² = 9216</div>
+      <div class="steps"><span class="num">96 − 4 = 92</span> ثم <span class="num">16</span></div>
+    </div>
+    <div class="ex">
+      <div class="eq">103² = 10609</div>
+      <div class="steps"><span class="num">103 + 3 = 106</span> ثم <span class="num">09</span></div>
+    </div>
+    <div class="ex">
+      <div class="eq">108² = 11664</div>
+      <div class="steps"><span class="num">108 + 8 = 116</span> ثم <span class="num">64</span></div>
+    </div>
+
+    <div class="why"><b>ليه بتشتغل؟</b> <span class="num">(100 − ف)² = 10000 − 200ف + ف²</span> = <span class="num">(100 − 2ف) × 100 + ف²</span>، و<span class="num">100 − 2ف</span> هو نفس الرقم ناقص الفرق. وفوق المية نفس الكلام بالجمع: <span class="num">(100 + ف)²</span>. ومربع الفرق لازم ياخد خانتين، فـ<span class="num">3² = 9</span> بتتكتب <span class="num">09</span>.</div>
+
+    <h3 class="sec">جرّب بنفسك</h3>
+    <div class="drill" data-drill="sq100"></div>
+
+    <div class="q">
+      <div class="qt">السؤال</div>
+      <div class="qtext">98² = ?</div>
+      <div class="qtext">104² = ?</div>
+      <details class="reveal"><summary>شوف الإجابة</summary><div class="ans"><span class="num">98² = 9604</span> (98−2=96 ثم 04) و <span class="num">104² = 10816</span> (104+4=108 ثم 16)</div></details>
+    </div>
+    <div class="donewrap"><button class="btn" data-done="16">خلصت الفصل ده ✓</button></div>
+  </section>
+
+  <section class="chapter" id="ch17" data-n="17">
+    <header class="chead"><span class="cnum num">17</span><h2>مجموع الأعداد المتتالية</h2></header>
+    <p class="lead">مجموع من ١ لـ ٢٠ من غير ما تجمع: زوّد واحد على الأخير، اضرب في عددهم، واقسم على ٢.</p>
+    <div class="idea"><b>الفكرة:</b> <span class="num">1 + 2 + ... + 20</span> ← <span class="num">20 × 21 ÷ 2 = 210</span>.</div>
+
+    <h3 class="sec">أمثلة محلولة</h3>
+    <div class="ex">
+      <div class="eq">1 + 2 + ... + 10 = 55</div>
+      <div class="steps"><span class="num">10 × 11 ÷ 2 = 55</span></div>
+    </div>
+    <div class="ex">
+      <div class="eq">1 + 2 + ... + 20 = 210</div>
+      <div class="steps"><span class="num">20 × 21 ÷ 2 = 210</span></div>
+    </div>
+    <div class="ex">
+      <div class="eq">1 + 2 + ... + 50 = 1275</div>
+      <div class="steps"><span class="num">50 × 51 ÷ 2 = 1275</span></div>
+    </div>
+    <div class="ex">
+      <div class="eq">1 + 2 + ... + 100 = 5050</div>
+      <div class="steps"><span class="num">100 × 101 ÷ 2 = 5050</span></div>
+    </div>
+    <div class="ex">
+      <div class="eq">5 + 6 + ... + 15 = 110</div>
+      <div class="steps">مش لازم تبدأ من ١: اجمع الطرفين <span class="num">5 + 15 = 20</span>، واضرب في عدد الأرقام <span class="num">11</span>، واقسم على ٢ ← <span class="num">110</span>. (عدد الأرقام = <span class="num">15 − 5 + 1 = 11</span>)</div>
+    </div>
+
+    <div class="why"><b>ليه بتشتغل؟</b> لأن الأطراف بتتجوز: <span class="num">1 + 20 = 21</span>، <span class="num">2 + 19 = 21</span>، و<span class="num">3 + 18 = 21</span>... كل زوج بيدي نفس الناتج، وفيه <span class="num">20 ÷ 2 = 10</span> أزواج، يبقى <span class="num">21 × 10 = 210</span>.</div>
+
+    <h3 class="sec">جرّب بنفسك</h3>
+    <div class="drill" data-drill="sumseq"></div>
+
+    <div class="q">
+      <div class="qt">السؤال</div>
+      <div class="qtext">1 + 2 + ... + 30 = ?</div>
+      <div class="qtext">1 + 2 + ... + 40 = ?</div>
+      <details class="reveal"><summary>شوف الإجابة</summary><div class="ans"><span class="num">30 × 31 ÷ 2 = 465</span> و <span class="num">40 × 41 ÷ 2 = 820</span></div></details>
+    </div>
+    <div class="donewrap"><button class="btn" data-done="17">خلصت الفصل ده ✓</button></div>
+  </section>
+
+  <section class="chapter" id="ch18" data-n="18">
+    <header class="chead"><span class="cnum num">18</span><h2>الكسور كنسبة مئوية</h2></header>
+    <p class="lead">كل كسر شائع ليه نسبة جاهزة في دماغك: النص ٥٠٪، الربع ٢٥٪، التُمن ١٢.٥٪. احفظها مرة واستخدمها على طول.</p>
+    <div class="idea"><b>الفكرة:</b> اقسم ١٠٠ على المقام، واضرب في البسط. <span class="num">100 ÷ 8 = 12.5</span>، يبقى <span class="num">3/8 = 12.5 × 3 = 37.5%</span>.</div>
+
+    <h3 class="sec">الكسور اللي بتقابلك</h3>
+    <div class="fracgrid">
+      <div>1/2 = 50%</div>
+      <div>1/4 = 25%</div>
+      <div>3/4 = 75%</div>
+      <div>1/5 = 20%</div>
+      <div>2/5 = 40%</div>
+      <div>1/8 = 12.5%</div>
+      <div>3/8 = 37.5%</div>
+      <div>5/8 = 62.5%</div>
+      <div>1/10 = 10%</div>
+      <div>1/20 = 5%</div>
+      <div>1/25 = 4%</div>
+      <div>1/50 = 2%</div>
+    </div>
+
+    <h3 class="sec">أمثلة محلولة</h3>
+    <div class="ex">
+      <div class="eq">3/8 × 40 = 15</div>
+      <div class="steps"><span class="num">40 ÷ 8 = 5</span> ← <span class="num">5 × 3 = 15</span></div>
+    </div>
+    <div class="ex">
+      <div class="eq">2/5 × 35 = 14</div>
+      <div class="steps"><span class="num">35 ÷ 5 = 7</span> ← <span class="num">7 × 2 = 14</span></div>
+    </div>
+    <div class="ex">
+      <div class="eq">5/8 × 64 = 40</div>
+      <div class="steps"><span class="num">64 ÷ 8 = 8</span> ← <span class="num">8 × 5 = 40</span></div>
+    </div>
+    <div class="ex">
+      <div class="eq">1/25 × 300 = 12</div>
+      <div class="steps"><span class="num">300 ÷ 25 = 12</span> ← <span class="num">12 × 1 = 12</span></div>
+    </div>
+
+    <div class="why"><b>ليه بتشتغل؟</b> النسبة معناها «من كل ١٠٠». فقيمة الكسر بالنسبة المئوية = <span class="num">100 × البسط ÷ المقام</span>. والقسمة على ٢ و٤ و٥ و٨ و١٠ سهلة في دماغك، ولو المقام ٣ أو ٦ النسبة بتطلع بكسور مكررة: <span class="num">1/3 = 33⅓%</span> و<span class="num">1/6 = 16⅔%</span>.</div>
+
+    <h3 class="sec">جرّب بنفسك</h3>
+    <div class="drill" data-drill="frac"></div>
+
+    <div class="q">
+      <div class="qt">السؤال</div>
+      <div class="qtext">3/8 = ? %</div>
+      <div class="qtext">5/8 = ? %</div>
+      <details class="reveal"><summary>شوف الإجابة</summary><div class="ans"><span class="num">3/8 = 37.5%</span> (100÷8=12.5 ×3) و <span class="num">5/8 = 62.5%</span> (12.5 ×5)</div></details>
+    </div>
+    <div class="donewrap"><button class="btn" data-done="18">خلصت الفصل ده ✓</button></div>
+  </section>
+
+  <section class="chapter" id="ch19" data-n="19">
+    <header class="chead"><span class="cnum num">19</span><h2>الباقي من القسمة على 9</h2></header>
+    <p class="lead">مجموع خانات الرقم بيديك باقي قسمته على ٩ على طول، من غير ما تقسم. ولو زاد على ٩، اجمع تاني.</p>
+    <div class="idea"><b>الفكرة:</b> <span class="num">4728</span> ← <span class="num">4+7+2+8 = 21</span> ← <span class="num">2+1 = 3</span>. الباقي <span class="num">3</span>، يعني <span class="num">4728 = 9 × 525 + 3</span>.</div>
+
+    <h3 class="sec">أمثلة محلولة</h3>
+    <div class="ex">
+      <div class="eq">856 ÷ 9 ← الباقي 1</div>
+      <div class="steps"><span class="num">8+5+6 = 19</span> ← <span class="num">1+9 = 10</span> ← <span class="num">1+0 = 1</span></div>
+    </div>
+    <div class="ex">
+      <div class="eq">1234 ÷ 9 ← الباقي 1</div>
+      <div class="steps"><span class="num">1+2+3+4 = 10</span> ← <span class="num">1</span></div>
+    </div>
+    <div class="ex">
+      <div class="eq">5678 ÷ 9 ← الباقي 8</div>
+      <div class="steps"><span class="num">5+6+7+8 = 26</span> ← <span class="num">2+6 = 8</span></div>
+    </div>
+    <div class="ex">
+      <div class="eq">4851 ÷ 9 ← الباقي 0</div>
+      <div class="steps"><span class="num">4+8+5+1 = 18</span> ← <span class="num">9</span> ← <span class="num">0</span>. الباقي صفر يعني الرقم بيتقسم على ٩ بالظبط (زي الفصل ١١).</div>
+    </div>
+
+    <div class="why"><b>ليه بتشتغل؟</b> أي رقم = <span class="num">9 × عدد + مجموع خاناته</span>. فمجموع الخانات بيحفظ نفس الباقي، والجمع والطرح والضرب كلهم بيحافظوا عليه. عشان كده تقدر تتأكد من أي حساب: خد باقي كل طرف وقارنهم. مثال: <span class="num">1000 − 486 = 514</span>. <span class="num">1000 ← 1</span>، و<span class="num">486 ← 18 ← 0</span>، و<span class="num">1 − 0 = 1</span>. والناتج <span class="num">514 ← 10 ← 1</span> ✓.</div>
+
+    <h3 class="sec">جرّب بنفسك</h3>
+    <div class="drill" data-drill="rem9"></div>
+
+    <div class="q">
+      <div class="qt">السؤال</div>
+      <div class="qtext" style="direction:rtl;text-align:right">الباقي من 4728 ÷ 9 = ?</div>
+      <div class="qtext" style="direction:rtl;text-align:right">الباقي من 1234 ÷ 9 = ?</div>
+      <details class="reveal"><summary>شوف الإجابة</summary><div class="ans"><span class="num">4728 ← 21 ← 3</span> يبقى الباقي <span class="num">3</span>، و<span class="num">1234 ← 10 ← 1</span> يبقى الباقي <span class="num">1</span>.</div></details>
+    </div>
+    <div class="donewrap"><button class="btn" data-done="19">خلصت الفصل ده ✓</button></div>
+  </section>
+
+  <section class="chapter" id="quiz" data-n="20">
     <header class="chead"><span class="cnum">★</span><h2>اختبار سريع</h2></header>
     <p class="lead">١٠ أسئلة من كل الفصول. اكتب الناتج في كل واحد، وبعد ما تخلص هتشوف نتيجتك.</p>
     <div id="quizBox"></div>
     <div class="donewrap"><button class="btn primary" id="quizCheck">صحّح</button></div>
     <div class="donewrap"><button class="btn" id="quizNew">أسئلة جديدة</button></div>
     <div class="score" id="quizScore"></div>
-    <footer>حساب في دماغك، ١٢ حيلة وكلها بتتمرن في دقايق.</footer>
+    <footer>حساب في دماغك، ١٩ حيلة وكلها بتتمرن في دقايق.</footer>
   </section>
 
 </main>
@@ -590,6 +880,36 @@ footer{color:var(--muted);font-size:15px;text-align:center;padding:30px 0 10px}
       }
       return {q: "هل " + n + " يقبل القسمة على " + d + "؟", a: (n % d === 0) ? "نعم" : "لا", h: reason, text: true, rtl: true};
     },
+    x15: function(){
+      var n = rnd(6,48)*2;
+      return {q: n+" × 15", a: n*15, h: n+" + "+(n/2)+" = "+(n+n/2)+" ← "+(n*15)};
+    },
+    x125: function(){
+      var n = rnd(2,20)*8;
+      return {q: n+" × 125", a: n*125, h: n+" ÷ 8 = "+(n/8)+" ← "+(n/8)+"000"};
+    },
+    teens: function(){
+      var a = rnd(11,19), b = rnd(11,19), ua = a%10, ub = b%10;
+      return {q: a+" × "+b, a: a*b, h: "("+a+" + "+ub+") = "+(a+ub)+" ← "+((a+ub)*10)+" + "+(ua*ub)+" = "+(a*b)};
+    },
+    sq100: function(){
+      var f = rnd(1,9), up = Math.random() < 0.4, n = up ? 100+f : 100-f, a = n*n;
+      var head = up ? n+f : n-f;
+      return {q: n+"²", a: a, h: "الفرق "+f+" ← "+head+" ثم "+("0"+f*f).slice(-2)};
+    },
+    sumseq: function(){
+      var n = pick([10,15,20,25,30,40,50,60,75,100]);
+      return {q: "1+2+...+"+n, a: n*(n+1)/2, h: n+" × "+(n+1)+" ÷ 2 = "+(n*(n+1)/2)};
+    },
+    frac: function(){
+      var f = pick([[1,2],[1,4],[3,4],[1,5],[2,5],[3,5],[4,5],[1,8],[3,8],[5,8],[7,8],[1,10],[1,20],[1,25],[1,50]]);
+      var num = f[0], den = f[1], pct = num*100/den;
+      return {q: num+"/"+den+" × 100", a: pct, h: "100 ÷ "+den+" = "+(100/den)+" ← × "+num+" = "+pct, noEq: true};
+    },
+    rem9: function(){
+      var n = rnd(100,9999), sum = String(n).split("").reduce(function(s,c){ return s + (+c); }, 0);
+      return {q: "الباقي من "+n+" ÷ 9", a: n%9, h: "مجموع الخانات = "+sum+" ← "+(n%9), rtl: true, noEq: true};
+    },
     sqrt: function(){ var k = rnd(12,99); return {q: "√" + (k*k), a: k, h: k + "² = " + (k*k)}; }
   };
 
@@ -616,7 +936,7 @@ footer{color:var(--muted);font-size:15px;text-align:center;padding:30px 0 10px}
     function next(){
       cur = DRILLS[kind]();
       dq.textContent = cur.q + " =";
-      if (cur.text) dq.textContent = cur.q;
+      if (cur.text || cur.noEq) dq.textContent = cur.q;
       dq.style.direction = cur.rtl ? "rtl" : "ltr";
       dq.style.textAlign = cur.rtl ? "right" : "left";
       input.value = ""; fb.textContent = ""; fb.className = "fb";
@@ -671,10 +991,16 @@ footer{color:var(--muted);font-size:15px;text-align:center;padding:30px 0 10px}
   document.getElementById("closeIdx").addEventListener("click", function(){ idx.classList.remove("open"); });
 
   sections.forEach(function(s,i){
+    if (s.getAttribute("data-n") === "13"){
+      var psep = document.createElement("li");
+      psep.className = "idxpart";
+      psep.textContent = "الجزء التاني";
+      idxList.appendChild(psep);
+    }
     var li = document.createElement("li");
     var a = document.createElement("a");
     a.href = "#";
-    a.innerHTML = '<span class="n">' + (s.getAttribute("data-n") === "13" ? "★" : s.getAttribute("data-n")) + '</span><span class="t">' + titles[i] + '</span><span class="ck" data-ck="' + i + '"></span>';
+    a.innerHTML = '<span class="n">' + (s.id === "quiz" ? "★" : s.getAttribute("data-n")) + '</span><span class="t">' + titles[i] + '</span><span class="ck" data-ck="' + i + '"></span>';
     a.addEventListener("click", function(e){ e.preventDefault(); idx.classList.remove("open"); show(i); });
     li.appendChild(a); idxList.appendChild(li);
   });
@@ -704,14 +1030,14 @@ footer{color:var(--muted);font-size:15px;text-align:center;padding:30px 0 10px}
   function paintCover(){
     var total = sections.length - 1;
     var c = 0;
-    sections.forEach(function(s){ if (s.getAttribute("data-n") !== "13" && state.done.indexOf(s.getAttribute("data-n")) !== -1) c++; });
+    sections.forEach(function(s){ if (s.id !== "quiz" && state.done.indexOf(s.getAttribute("data-n")) !== -1) c++; });
     var el = document.getElementById("coverCount");
-    if (c === 0) el.textContent = "١٢ فصل · يشتغل على الموبايل · من غير حساب";
+    if (c === 0) el.textContent = "١٩ فصل · يشتغل على الموبايل · من غير حساب";
     else if (c < total) el.textContent = "خلصت " + c + " من " + total + " فصل";
     else el.textContent = "خلصت الكتاب كله ✓ — ارجع لأي فصل من الفهرس";
   }
 
-  var QUIZ_KINDS = ["x11","x5","x9","x4","sq5","diff","base100","add","pct","div","sqrt"];
+  var QUIZ_KINDS = ["x11","x5","x9","x4","sq5","diff","base100","add","pct","div","sqrt","x15","x125","teens","sq100","sumseq","frac","rem9"];
   var quizBox = document.getElementById("quizBox");
   var quizItems = [];
 
